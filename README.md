@@ -14,6 +14,30 @@ It uses configurable mission parameters, simulated subsystem behaviour, communic
 
 > **Project scope:** CubeSat-X is a software-only engineering simulation. It does not use physical satellite hardware, perform actual RF transmission, or represent flight-qualified satellite software.
 
+## Project Screenshots
+
+The following screenshots demonstrate the main simulation and verification features.
+
+### 1. Mission Simulation
+
+![CubeSat-X Mission Simulation](screenshots/mission-simulation.png)
+
+### 2. Ground Station Dashboard
+
+![Ground Station Dashboard](screenshots/ground-station-dashboard.png)
+
+### 3. RF Link Budget Analysis
+
+![RF Link Budget Calculation](screenshots/rf-link-budget.png)
+
+### 4. Automated Test Execution
+
+![Automated Test Execution](screenshots/test-execution.png)
+
+### 5. Verification Test Results
+
+![Verification Test Results](screenshots/test-results.png)
+
 ## Verification Snapshot
 
 | Metric | Result |
@@ -60,23 +84,23 @@ It uses configurable mission parameters, simulated subsystem behaviour, communic
             |
        Sensor Data
             |
-       Telemetry Generation
+      Telemetry Generation
             |
-      CRC32 Packet Validation
+     CRC32 Packet Validation
             |
-    Simulated Communication Channel
+   Simulated Communication Channel
             |
-        Ground Station
+       Ground Station
             |
-      +-----+------+
-      |            |
-   Dashboard   Command Console
-      |            |
-      +------+-----+
-             |
-       Mission Logging
-             |
-      Automated Verification
+     +-----+------+
+     |            |
+  Dashboard   Command Console
+     |            |
+     +------+-----+
+            |
+      Mission Logging
+            |
+     Automated Verification
 ```
 
 ## Technology Stack
@@ -189,52 +213,60 @@ Records timestamped events, including:
 
 ```text
 CubeSat-X/
-├── satellite/
-│   ├── onboard_computer.py
-│   ├── sensors.py
-│   └── power_system.py
-│
-├── communication/
-│   ├── telemetry.py
-│   ├── command_handler.py
-│   └── communication_channel.py
-│
-├── ground_station/
-│   ├── ground_station.py
-│   ├── dashboard.py
-│   └── command_console.py
-│
-├── simulation/
-│   ├── satellite_simulator.py
-│   ├── mission_scenario.py
-│   ├── fault_injector.py
-│   ├── rf_link_budget.py
-│   └── config_validator.py
-│
-├── verification/
-│   ├── requirements.py
-│   ├── test_satellite.py
-│   ├── test_communication.py
-│   ├── test_config_validator.py
-│   ├── test_rf_link_budget.py
-│   ├── test_fault_injection.py
-│   ├── test_mission_logger.py
-│   └── test_command_handler.py
-│
-├── documentation/
-│   ├── system_requirements.md
-│   ├── system_architecture.md
-│   ├── interface_control_document.md
-│   └── verification_test_report.md
-│
-├── data/
-│   └── mission_config.json
-│
-├── main.py
-├── README.md
-├── requirements.txt
-├── test_dashboard.py
-└── test_command_console.py
+|
+|-- satellite/
+|   |-- onboard_computer.py
+|   |-- sensors.py
+|   |-- power_system.py
+|
+|-- communication/
+|   |-- telemetry.py
+|   |-- command_handler.py
+|   |-- communication_channel.py
+|
+|-- ground_station/
+|   |-- ground_station.py
+|   |-- dashboard.py
+|   |-- command_console.py
+|
+|-- simulation/
+|   |-- satellite_simulator.py
+|   |-- mission_scenario.py
+|   |-- fault_injector.py
+|   |-- rf_link_budget.py
+|   |-- config_validator.py
+|
+|-- verification/
+|   |-- requirements.py
+|   |-- test_satellite.py
+|   |-- test_communication.py
+|   |-- test_config_validator.py
+|   |-- test_rf_link_budget.py
+|   |-- test_fault_injection.py
+|   |-- test_mission_logger.py
+|   |-- test_command_handler.py
+|
+|-- documentation/
+|   |-- system_requirements.md
+|   |-- system_architecture.md
+|   |-- interface_control_document.md
+|   |-- verification_test_report.md
+|
+|-- data/
+|   |-- mission_config.json
+|
+|-- screenshots/
+|   |-- mission-simulation.png
+|   |-- ground-station-dashboard.png
+|   |-- rf-link-budget.png
+|   |-- test-execution.png
+|   |-- test-results.png
+|
+|-- main.py
+|-- README.md
+|-- requirements.txt
+|-- test_dashboard.py
+|-- test_command_console.py
 ```
 
 ## Installation and Execution
@@ -345,7 +377,7 @@ CubeSat-X is an educational software simulation with the following limitations:
 CubeSat-X was developed as a practical learning exercise in satellite systems engineering, avionics architecture, telemetry, communication concepts, fault handling, mission simulation, and verification.
 
 The goal is to apply software engineering and verification practices to selected satellite subsystem behaviours while developing a stronger understanding of spacecraft systems engineering.
- 
+
 ## Repository
 
 **GitHub:** https://github.com/Praveenpspk12/CubeSat-X
