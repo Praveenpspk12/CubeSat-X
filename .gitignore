@@ -1,0 +1,27 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated log files
+*.log
+
+# Generated mission output
+data/mission_events.log
+data/telemetry_log.csv
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

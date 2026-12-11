@@ -1,0 +1,21 @@
+
+{
+    "satellite_id": "SAT-001",
+    "mission_name": "CubeSat-X Demonstration Mission",
+    "simulation_cycles": 10,
+    "communication": {
+        "latency": 0,
+        "packet_loss_probability": 0.05,
+        "corruption_probability": 0.02
+    },
+    "battery": {
+        "initial_percentage": 100,
+        "initial_voltage": 8.2,
+        "low_threshold": 30,
+        "critical_threshold": 15
+    },
+    "temperature": {
+    "initial_celsius": 25.0,
+    "maximum_safe_temperature": 60.0
+}
+}
