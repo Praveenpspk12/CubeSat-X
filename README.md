@@ -39,6 +39,19 @@ CubeSat-X includes an interactive mission-control dashboard built with Streamlit
 ### Automated Test Execution
 ![Test Execution](screenshots/test-execution.png)
 
+
+### Updated Mission Control Dashboard
+
+#### Mission Overview
+![Mission Overview](screenshots/mission-overview-new.png)
+
+#### Telemetry Monitoring
+![Telemetry Dashboard](screenshots/telemetry-new.png)
+
+#### Fault Management and Safe Mode
+![Fault Management](screenshots/fault-management-new.png)
+
+
 ### Verification Results
 ![Test Results](screenshots/test-results.png)
 
