@@ -25,3 +25,7 @@ data/telemetry_log.csv
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Windows metadata
+Desktop.ini
+**/desktop.ini
